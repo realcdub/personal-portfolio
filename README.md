@@ -9,12 +9,14 @@
 
 ## Project Case Studies
 
-**Cluck or Escape** - Client Prediction & Hit Validation
+- **Cluck or Escape** - Client Prediction & Hit Validation
 
-**Software Renderer** - Multi-threading Face Rendering
+- **Software Renderer** - Multi-threading Face Rendering
 
 ## Build
-  ```
-  git clone https://github.com/realcdub/personal-portfolio.git
-  ```
-  Open index.html
+**1.** Clone the repository
+```
+git clone https://github.com/realcdub/personal-portfolio.git
+```
+**2.**
+    Open index.html
