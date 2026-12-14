@@ -337,3 +337,16 @@ Also center the project description and title, along with making sure the projec
         margin-top: 15px;
     }
 }
+
+/*
+Section: Project Cards
+Prompt: For of 445px and below, ensure that the links for the projects stack on top of each other, 
+instead of the margin between the links.
+*/
+
+@media (max-width: 445px) {
+    .project-description a {
+        display: block;
+        margin: 0;
+    }
+}
