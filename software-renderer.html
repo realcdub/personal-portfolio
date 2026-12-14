@@ -26,9 +26,8 @@
             <h3>Naive Approach</h3>
             <p>Loop through all faces of a 3D model and render them on a single thread. This resulted in a render time of ~28 ms after several runs. This is the equivalent of approximately 35 frames per second, which is not great.</p>
             <h3>Implemented Approach</h3>
-            <p>Loop through all faces of a 3D model and render them on multiple threads. This resulted in a render time of ~9.5 ms (2.9x speedup) after several runs. This is the equivalent of approximately 105 frames per second, which is a significant improvement. However, this approach introduces a race condition, which can result in the possibility z-buffer issues, which can cause a face that is supposed to be hidden to overlap another.</p>
-            <h3>Tradeoffs</h3>
-            <p>Overlapping faces are an issue in the implemented approach. I attempted to place z-buffer checking in a critical section but this did not improve the performance. Therefore, the issue persists. However, this can be solved with a tile-based approach, which gives a thread to portions of the screen, preventing multiple threads from acting on the same face, while still maintaing a speedup.</p>
+            <p>Loop through all faces of a 3D model and render them on multiple threads. This resulted in a render time of ~9.5 ms (2.9x speedup) after several runs. This is the equivalent of approximately 105 frames per second, which is a significant improvement. However, this approach introduces a race condition, which can cause z-buffer issues, meaning that faces that are supposed to be hidden are rendered over other faces.</p> <h3>Tradeoffs</h3>
+            <p>Overlapping faces are an issue in the implemented approach. I attempted to place z-buffer checking in a critical section but this did not improve the performance. Therefore, the issue persists. However, this can be solved with a tile-based approach, which gives a thread to portions of the screen, preventing multiple threads from acting on the same face, while still maintaining a speedup.</p>
         </section>
     </main>
 </body>
