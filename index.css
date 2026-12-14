@@ -297,16 +297,12 @@ hr {
 .project-description a {
     color: var(--anchor-text-color);
     text-decoration: underline;
-    margin-right: 15px;
+    margin-right: 25px;
 }
 
 .project-description a:hover {
     color: var(--hover-anchor-text-color);
 }
-
-/* .project-card:hover {
-    border-color: var(--anchor-text-color);
-} */
 
 .project-card img {
     width: 50%;
