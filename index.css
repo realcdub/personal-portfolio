@@ -279,6 +279,10 @@ hr {
     font-size: 1.5rem;
 }
 
+.project-description h3 {
+    margin-top: 0;
+}
+
 .project-description p {
     margin-top: 0;
 }
@@ -305,9 +309,7 @@ hr {
 } */
 
 .project-card img {
-    aspect-ratio: 16/9;
     width: 50%;
-    /* object-fit: cover; */
     margin: 0;
 }
 
