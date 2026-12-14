@@ -6,7 +6,7 @@
     --hover-anchor-text-color: #f7a66c;
     --theme-selected-bg: #555;
     --project-card-width: 275px;
-    --project-image-height: 150px;
+    --project-image-height: 250px;
     --project-image-border-color: #383737;
 }
 
@@ -60,7 +60,7 @@ nav {
     position: fixed;
     width: 100%;
     background: var(--navigation-bg);
-    justify-content: right;
+    justify-content: space-between;
     z-index: 1;
 }
 
@@ -93,6 +93,12 @@ You are only allowed to work on the "index.css" file. Do not modify any other fi
 */
 
 /* ---------- Navigation ---------- */
+
+nav p {
+    padding: 0px 25px 0px 25px;
+    font-weight: bold;
+    font-size: 1.25rem;
+}
 
 nav ul {
     list-style-type: none;
@@ -204,8 +210,8 @@ When the screen is not wide enough to display the entire navigation, ensure that
 }
 
 #logo {
-    width: 175px;
-    height: 175px;
+    width: 115px;
+    height: 115px;
     border-radius: 100%;
     margin: 100px 25px 5px 25px;
     object-fit: cover;
@@ -261,45 +267,75 @@ hr {
     padding-top: 18px;
 }
 
-@media (min-width: 700px) {
-    .project-list {
-        grid-template-columns: 1fr 1fr;
-    }
-}
-
-@media (min-width: 1024px) {
-    .project-list {
-        grid-template-columns: 1fr 1fr 1fr;
-    }
-}
-
 .project-card {
-    overflow: hidden;
-    border-radius: 12px;
-    background-color: var(--navigation-bg);
-    width: var(--project-card-width);
-    border: 1px solid var(--project-image-border-color);
-}
-
-.project-card:hover {
-    border-color: var(--anchor-text-color);
-}
-
-.project-card img {
+    display: flex;
+    justify-content: space-between;
+    align-items: stretch;
     width: 100%;
-    height: var(--project-image-height);
-    object-fit: cover;
-    margin: 0;
 }
 
-.project-description {
-    margin: 10px;
-}
-
-.project-description h3 {
-    text-align: center;
+.project-title {
+    font-weight: bold;
+    font-size: 1.5rem;
 }
 
 .project-description p {
+    margin-top: 0;
+}
+
+.project-description {
+    width: 50%;
+    text-align: left;
+    padding-right: 15px;
+    padding-left: 15px;
+}
+
+.project-description a {
+    color: var(--anchor-text-color);
+    text-decoration: underline;
+    margin-right: 15px;
+}
+
+.project-description a:hover {
+    color: var(--hover-anchor-text-color);
+}
+
+/* .project-card:hover {
+    border-color: var(--anchor-text-color);
+} */
+
+.project-card img {
+    aspect-ratio: 16/9;
+    width: 50%;
+    /* object-fit: cover; */
     margin: 0;
+}
+
+/*
+Section: Project Cards
+
+Prompt:
+When the screen reaches a max width of 1024px, ensure that the cards switch their layout, so the image is on top and the title and description is on the bottom, so the images do no stretch. 
+Also center the project description and title, along with making sure the project image is first, then the description, despite the ordering being swapped for image and description on each card.
+*/
+@media (max-width: 1024px) {
+    .project-card {
+        justify-content: center;
+        align-items: center;
+        flex-direction: column;
+    }
+
+    .project-card img {
+        order: -1;
+        width: 100%;
+        height: auto;
+        aspect-ratio: auto;
+    }
+
+    .project-description {
+        box-sizing: border-box;
+        width: 100%;
+        text-align: center;
+        margin-top: 15px;
+    }
 }

@@ -13,14 +13,15 @@
 <body>
     <header>
         <nav aria-label="Navigation">
+            <p>Charles White</p>
             <ul>
-            <!-- Section: Navigation
-            Prompt:
-            Integrate a dark mode light button on the top right of the screen, within the navigation. 
-            Create two separate buttons for both the light mode and dark mode images in the images folder. 
-            However, ensure that they are on a shared background and when one is pressed, it is given a distinctive color on the background to show which one is currently selected. 
-            When the screen is not wide enough to display the entire navigation, ensure that the button is available in the dropdown of the navigation. 
-            -->
+                <!-- Section: Navigation
+                Prompt:
+                Integrate a dark mode light button on the top right of the screen, within the navigation. 
+                Create two separate buttons for both the light mode and dark mode images in the images folder. 
+                However, ensure that they are on a shared background and when one is pressed, it is given a distinctive color on the background to show which one is currently selected. 
+                When the screen is not wide enough to display the entire navigation, ensure that the button is available in the dropdown of the navigation. 
+                -->
                 <li class="menu-item"><button id="menu-button" type="button" aria-label="Open navigation menu" aria-expanded="false"><img id="menu-icon" src="images/menu.svg" alt=""></button></li>
                 <li><a href="#intro">Introduction</a></li>
                 <li><a href="#about">About</a></li>
@@ -44,37 +45,41 @@
     <main>
         <section id="intro" aria-labelledby="intro-heading">
             <h1 id="intro-heading">Charles White</h1>
+            <p>Undergraduate computer science student at Michigan State University.</p>
             <a href="https://github.com/realcdub" target="_blank" class="social-button"><img src="images/GitHub_Invertocat_White.png" alt="Github Icon"></a>
             <a href="https://www.linkedin.com/in/whitecharles/" target="_blank" class="social-button"><img src="images/InBug-White.png" alt="LinkedIn Icon"></a>
-            <p>Undergraduate computer science student, focusing on low-level graphics and network programming.</p>
         </section>
 
         <section id="about" aria-labelledby="about-heading">
             <h2 id="about-heading">About</h2>
-            <hr>
-            <p>I am currently a Michigan State University student studying computer science. At Michigan State University, I have participated in programming events such as SpartaHack X, a programming hackathon and Advent of Code, a series of programming challenges around Christmas time.</p>
-            <p>Additionally, I work on many personal projects. Currently, I am creating a 3D renderer with the help of the <a href="https://haqr.eu/tinyrenderer/rasterization/">TinyRenderer</a> course by ssloy and I am creating a internet traffic control application for developers to simulate poor network performance.</p>
-            <p>Beyond my technical endeavors, I play the trumpet and am a member of the pep band at Michigan State University.</p>
+            <p>I am a junior computer science student with a computer systems concentration at Michigan State University. Currently, I am focused on low-level systems, computer graphics, networking, and performance engineering.
+                In Summer 2027, I will be interning on the Digital/AI team at Ecolab. Outside of class, I enjoy programming and understanding how systems work at a low level. Also, I am a trumpet player and enjoy playing gospel, jazz, and classical music.</p>
         </section>
  
         <section id="projects" aria-labelledby="project-heading">
             <h2 id="project-heading">Projects</h2>
-            <hr>
             <div class="project-list">
-                <article class="project-card" aria-labelledby="raycaster-heading">
-                    <a href="https://github.com/realcdub/raycaster">
-                        <img src="images/raycaster_banner.png" alt="Different colored walls being shown by raycaster">
-
-                        <div class="project-description">
-                            <h3 id="raycaster-heading">2D Raycaster</h3>
-                            <p><strong>Description:</strong> Two dimensional software-rendered raycasting engine built without the use of 3D graphics APIs.</p>
-                            <p><strong>Tools:</strong> C++, SDL3</p>
-                        </div>
-
-                    </a>
+                <article class="project-card" aria-labelledby="cluck-or-scape-heading">
+                    <img src="images/cluck-or-escape.webp" alt="Cluck or escape logo">
+                    <div class="project-description">
+                        <p class="project-title" id="raycaster-heading">Cluck or Escape</p>
+                        <p>A game where hiders, with loud chicken toys on their feet, must escape a seeker by finding keys. The seeker has limited vision but can use other senses to locate hiders. This game reached 121.4K+ visits with a peak concurrent player count of 100+ players.</p>
+                        <a href="./cluck-or-escape.html">Read Case Study</a>
+                        <a href="https://www.roblox.com/games/140240825269724/Cluck-or-Escape" target="_blank">Play on Roblox</a>
+                    </div>
                 </article>
 
-                <article class="project-card" aria-labelledby="identical-rooms-heading">
+                <article class="project-card" aria-labelledby="cluck-or-scape-heading">
+                    <div class="project-description">
+                        <p class="project-title" id="raycaster-heading">Word Scramble</p>
+                        <p>A anagram word game where players are given a definition, scrambled letters, and a few seconds to try and find the word. The last player standing wins.</p>
+                        <a href="./word-scramble.html">Read Case Study</a>
+                        <a href="https://www.roblox.com/games/82981567483664/Word-Scramble" target="_blank">Play on Roblox</a>
+                    </div>
+                    <img src="images/word-scramble.webp" alt="Word scramble thumbnail">
+                </article>
+
+                <!-- <article class="project-card" aria-labelledby="identical-rooms-heading">
                     <a href="https://www.roblox.com/games/86973330225896/Identical-Rooms">
                         <img src="images/identical_rooms_banner.webp" alt="Thumbnail for Identical Rooms game">
 
@@ -96,22 +101,23 @@
                             <p><strong>Tools:</strong> React.js, Tailwind CSS, Express.js, Vite, Vercel</p>
                         </div>
                     </a>
-                </article>
+                </article> -->
             </div> 
         </section>
 
         <section id="contact" aria-labelledby="contact-heading">
             <h2 id="contact-heading">Contact</h2>
-            <hr>
             <address>
                 <p>Email: <a href="mailto:chwh1021@gmail.com">chwh1021@gmail.com</a></p>
-                <p>GitHub: <a href="https://github.com/realcdub">realcdub</a></p>
             </address>
+            <a href="https://github.com/realcdub" target="_blank" class="social-button"><img src="images/GitHub_Invertocat_White.png" alt="Github Icon"></a>
+            <a href="https://www.linkedin.com/in/whitecharles/" target="_blank" class="social-button"><img src="images/InBug-White.png" alt="LinkedIn Icon"></a>
         </section>
     </main>
 
     <footer>
         <p>Copyright &copy; <time datetime="2026">2026</time> Charles White</p>
+        
     </footer>
 </body>
 </html>
